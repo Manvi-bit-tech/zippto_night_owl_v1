@@ -8,7 +8,7 @@
 
 ## Deliverables
 
-* **Live Dashboard (Streamlit):** `[Paste Streamlit Community Cloud URL here after deploying]`
+* **Live Dashboard (Streamlit):** `https://zippto-night-owls-delivery.streamlit.app`
 * **1-Page CFO Memo & Report:** `report/cfo_memo.pdf`
 * **Report:** `report/report.md`
 * **Analysis Notebooks:**
