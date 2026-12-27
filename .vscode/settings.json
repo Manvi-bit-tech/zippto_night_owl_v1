@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "DuckDB",
+            "name": "zippto.duckdb",
+            "database": "${workspaceFolder:zippto_night_owl_v1}/build_duckdb.py"
+        }
+    ]
+}
